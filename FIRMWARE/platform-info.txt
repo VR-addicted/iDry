@@ -1,0 +1,142 @@
+{
+  "schema": "pbwz-platform-info-v1",
+  "projectId": "idry",
+  "name": "iDry",
+  "summary": "Smart grow & dry-box controller with Servo, MQTT & VPD Auto",
+  "githubUrl": "https://github.com/VR-addicted/iDry",
+  "framework": "platformio-arduino",
+  "buildNumber": 200,
+  "version": "v1.200",
+  "versionSemantic": "1.0.200",
+  "updatedAt": "2026-12-20T04:36:09Z",
+  "buildDate": "2026-12-20",
+  "lastChange": "2026-12-20 05:36:09 | v1.200 | bootloop on mqtt loss connction bug fixed [26505d9]",
+  "hardware": {
+    "chipId": "ESP32-S3",
+    "shortChip": "ESP32-S3",
+    "arch": "ESP32-S3 Dual-Core @ 240 MHz • 16MB QIO Flash + 8MB OPI PSRAM • e-Ink / TFT",
+    "cpuArch": "Xtensa LX7 Dual-Core",
+    "cpuFreqMhz": 240,
+    "ramRequirement": "512 KB SRAM + 8MB OPI PSRAM (YD-ESP32-S3 N16R8)",
+    "psramRequired": true,
+    "psramMode": "OPI",
+    "psramSpeedMhz": 80,
+    "imu": "BME280 / SHT31 Dual-Climate + TSL2561 Lux",
+    "bridge": "WiFi WebUI + MQTT + ESP-NOW v5 Master/Slave Mesh"
+  },
+  "flash": {
+    "defaultBaud": 921600,
+    "flashSize": "16MB",
+    "flashMode": "qio",
+    "flashFreq": "80m",
+    "bootloaderOffset": "0x0",
+    "partitionTableOffset": "0x8000",
+    "appOffset": "0x10000",
+    "storageOffset": "0xd10000",
+    "customPartitionTable": true,
+    "keepUserDataOffsets": [
+      "0x9000"
+    ],
+    "totalBundleSizeKB": 1573,
+    "totalBundleSizeFormatted": "1.54 MB",
+    "files": {
+      "bootloader": {
+        "name": "bootloader.bin",
+        "path": "FIRMWARE/bootloader.bin",
+        "offset": "0x0",
+        "sizeBytes": 15104,
+        "sizeKB": 15,
+        "present": true,
+        "md5": "56375b35ec88d866bcaf826644b86231"
+      },
+      "partitionTable": {
+        "name": "partition-table.bin",
+        "path": "FIRMWARE/partition-table.bin",
+        "offset": "0x8000",
+        "sizeBytes": 3072,
+        "sizeKB": 3,
+        "present": true,
+        "md5": "d1318c3c3255b9c2ae1a92c20ca6a247"
+      },
+      "firmware": {
+        "name": "firmware.bin",
+        "path": "FIRMWARE/firmware.bin",
+        "offset": "0x10000",
+        "sizeBytes": 1592224,
+        "sizeKB": 1555,
+        "present": true,
+        "md5": "f5d29668a3a5e546c1aee1c9e4e9cc0e"
+      },
+      "storage": {
+        "name": "storage.bin",
+        "path": "FIRMWARE/storage.bin",
+        "offset": "0xd10000",
+        "sizeBytes": 0,
+        "sizeKB": 0,
+        "present": false,
+        "md5": ""
+      }
+    },
+    "partitions": [
+      {
+        "name": "bootloader.bin",
+        "offset": "0x0",
+        "sizeKB": 15
+      },
+      {
+        "name": "partition-table.bin",
+        "offset": "0x8000",
+        "sizeKB": 3
+      },
+      {
+        "name": "firmware.bin",
+        "offset": "0x10000",
+        "sizeKB": 1555
+      }
+    ],
+    "partitionTableMap": [
+      {
+        "name": "nvs",
+        "type": "data",
+        "subtype": "nvs",
+        "offset": "0x9000",
+        "sizeKB": 20
+      },
+      {
+        "name": "otadata",
+        "type": "data",
+        "subtype": "ota",
+        "offset": "0xe000",
+        "sizeKB": 8
+      },
+      {
+        "name": "app0",
+        "type": "app",
+        "subtype": "ota_0",
+        "offset": "0x10000",
+        "sizeKB": 6656
+      },
+      {
+        "name": "app1",
+        "type": "app",
+        "subtype": "ota_1",
+        "offset": "0x690000",
+        "sizeKB": 6656
+      },
+      {
+        "name": "spiffs",
+        "type": "data",
+        "subtype": "spiffs",
+        "offset": "0xd10000",
+        "sizeKB": 2944
+      },
+      {
+        "name": "coredump",
+        "type": "data",
+        "subtype": "coredump",
+        "offset": "0xff0000",
+        "sizeKB": 64
+      }
+    ]
+  }
+}
