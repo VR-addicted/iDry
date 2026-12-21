@@ -8,9 +8,9 @@
   "buildNumber": 200,
   "version": "v1.200",
   "versionSemantic": "1.0.200",
-  "updatedAt": "2026-12-20T04:36:09Z",
-  "buildDate": "2026-12-20",
-  "lastChange": "2026-12-20 05:36:09 | v1.200 | bootloop on mqtt loss connction bug fixed [26505d9]",
+  "updatedAt": "2026-12-21T03:10:39Z",
+  "buildDate": "2026-12-21",
+  "lastChange": "2026-12-21 04:10:38 | v1.200 | chore(firmware): standardize FIRMWARE bundle, platform-info.txt and last-changes.txt [89d0f8f]",
   "hardware": {
     "chipId": "ESP32-S3",
     "shortChip": "ESP32-S3",
